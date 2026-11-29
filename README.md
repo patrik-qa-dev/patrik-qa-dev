@@ -60,7 +60,7 @@ Highlights:
 
 | Area | What I do | What you get |
 |---|---|---|
-| **API testing** | Postman collections run from the command line and CI with Newman – requests, status codes, response content and response times checked | Newman HTML report |
+| **API testing** | Postman collections with my own pre-request and test scripts, so every request and the whole collection run automatically – status codes, response content and response times checked, data passed between requests with variables. The collection runs from the command line and CI with Newman | Newman HTML report |
 | **Performance & load testing** | k6 – load, stress and spike tests with thresholds (response time, error rate) | k6 HTML report with response times, throughput and errors |
 
 ### Project
