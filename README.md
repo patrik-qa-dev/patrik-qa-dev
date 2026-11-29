@@ -1,6 +1,6 @@
 # Hi, I'm Patrik – QA Engineer 👋
 
-**ISTQB-certified QA engineer – manual and automated testing of web applications.**
+**ISTQB-certified QA engineer with 3+ years of hands-on experience in manual and automated testing of web applications.**
 
 ## How I test
 
