@@ -30,7 +30,7 @@ then the same test cases automated twice.
 
 | | Repository | Live |
 |---|---|---|
-| 📝 **Manual testing** | [saucedemo-manual-testing](https://github.com/patrik-qa-dev/saucedemo-manual-testing) – test cases, 64 bug reports, test summary, evidence | [Test case workbook](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
+| 📝 **Manual testing** | [saucedemo-manual-testing](https://github.com/patrik-qa-dev/saucedemo-manual-testing) – test plan, test cases, 64 bug reports, test summary, evidence | [Test case workbook](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
 | 🎭 **Playwright + TypeScript** | [playwright-e2e-framework](https://github.com/patrik-qa-dev/saucedemo-automation-testing/tree/main/playwright-e2e-framework) – 158 tests, visual regression | [HTML report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/) |
 | 🌲 **Cypress + TypeScript** | [cypress-e2e-framework](https://github.com/patrik-qa-dev/saucedemo-automation-testing/tree/main/cypress-e2e-framework) – the same 158 tests | [Mochawesome report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/) |
 
