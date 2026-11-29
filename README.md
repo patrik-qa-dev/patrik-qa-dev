@@ -2,7 +2,18 @@
 
 **ISTQB-certified QA engineer with 3+ years of hands-on experience in manual and automated testing of web applications, API and performance testing.**
 
-## How I test
+## What I test
+
+| | Area | What it covers |
+|---|---|---|
+| 🖥️ | **UI software testing** | Manual testing (test plan, test cases, bug reports, test summary) and automated end-to-end testing with **Playwright** or **Cypress**, including visual regression |
+| ⚙️ | **Beyond the UI** | **API testing** with Postman + Newman, **performance and load testing** with k6, **backend unit testing** with JUnit and **microbenchmarks** with JMH |
+
+Every project ends with **reports anyone can open in a browser** – no tools needed to see the results.
+
+---
+
+## How I test UI software
 
 When I get a task – for example a website to test – I always work in the same order:
 **first manual testing, then automation in the framework you prefer, with live reports at the end.**
@@ -16,14 +27,9 @@ your website  ──►  1. analyse  ──►  2. manual testing  ──►  3.
 | **1. Analyse** | Explore the application, its users and risks, and plan the scope | Test plan and coverage matrix (users × areas) |
 | **2. Manual testing** | Structured test cases with expected / actual results, exploratory testing, bug hunting with every user role | Test case workbook, detailed bug reports with steps to reproduce and evidence, a one-page test summary |
 | **3. Automation** | Playwright or Cypress with TypeScript – the framework you choose. Every manual test case is automated 1:1, and every bug is a test | A maintainable framework: page logic, test data and tests kept apart |
-| **4. CI & reports** | GitHub Actions on every push, visual regression, reports published online | A green / red status for every change and a live HTML report anyone can open in a browser |
+| **4. CI & reports** | GitHub Actions on every push, visual regression, reports published online | A green / red status for every change and a live HTML report |
 
-The project below shows this whole process on a real web shop – the manual testing repository and the
-two automation frameworks built from it.
-
----
-
-## Featured project – Sauce Demo, from manual testing to automation
+### Project – Sauce Demo, from manual testing to automation
 
 The full process on the [Sauce Demo](https://www.saucedemo.com) web shop: **185 test steps, 5 users, 64 bugs found**,
 then the same test cases automated twice.
@@ -50,14 +56,29 @@ Highlights:
 
 ---
 
-## Beyond the UI – API, performance and unit testing
+## How I test the API and performance of a web application
 
-| Area | Tools | Report |
+| Area | What I do | What you get |
 |---|---|---|
 | **API testing** | Postman collections run from the command line and CI with Newman – requests, status codes, response content and response times checked | Newman HTML report |
-| **Performance & load testing** | k6 – load, stress and spike tests with thresholds (response time, error rate) | HTML report with response times, throughput and errors |
-| **Unit testing** | JUnit (Java) | HTML test report, results in CI |
-| **Microbenchmarks** | JMH – Java Microbenchmark Harness | benchmark report (throughput / average time per operation) |
+| **Performance & load testing** | k6 – load, stress and spike tests with thresholds (response time, error rate) | k6 HTML report with response times, throughput and errors |
+
+### Project
+
+🚧 *Coming soon – Postman + Newman and k6 tests of a public web API, with live reports.*
+
+---
+
+## How I test the backend – JUnit and JMH
+
+| Area | What I do | What you get |
+|---|---|---|
+| **Unit testing** | JUnit tests of the Java code – behaviour, edge cases, error handling | HTML test report, results in CI |
+| **Microbenchmarks** | JMH (Java Microbenchmark Harness) – how fast the critical code paths are, run with a PowerShell runner script | Benchmark report (throughput / average time per operation) |
+
+### Project
+
+🚧 *Coming soon – JUnit and JMH tests of a Java backend, with reports.*
 
 ---
 
