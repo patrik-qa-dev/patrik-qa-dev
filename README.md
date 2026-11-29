@@ -54,7 +54,7 @@ Highlights:
 
 | Area | Tools | Report |
 |---|---|---|
-| **API testing** | Postman collections run from the command line and CI with Newman · k6 – requests, status codes, response content and response times checked | Newman HTML report · k6 HTML report |
+| **API testing** | Postman collections run from the command line and CI with Newman – requests, status codes, response content and response times checked | Newman HTML report |
 | **Performance & load testing** | k6 – load, stress and spike tests with thresholds (response time, error rate) | HTML report with response times, throughput and errors |
 | **Unit testing** | JUnit (Java) | HTML test report, results in CI |
 | **Microbenchmarks** | JMH – Java Microbenchmark Harness | benchmark report (throughput / average time per operation) |
