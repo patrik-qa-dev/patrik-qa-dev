@@ -1,6 +1,6 @@
 # Hi, I'm Patrik – QA Engineer 👋
 
-**ISTQB-certified QA engineer with 3+ years of hands-on experience in manual and automated testing of web applications, API and performance testing.**
+**ISTQB-certified QA engineer with 3+ years of hands-on experience in manual and automated testing of web applications, API and performance testing, and backend testing in Java with JUnit and JMH microbenchmarks.**
 
 ## What I test
 
