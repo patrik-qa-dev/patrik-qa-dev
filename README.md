@@ -2,20 +2,24 @@
 
 **ISTQB-certified QA engineer – manual and automated testing of web applications.**
 
-I test the way a product team needs it: first I understand the application and test it by hand,
-then I turn the test cases into automated tests that run on every change, with readable reports
-that anyone can open in a browser.
-
----
-
 ## How I test
+
+When I get a task – for example a website to test – I always work in the same order:
+**first manual testing, then automation in the framework you prefer, with live reports at the end.**
+
+```
+your website  ──►  1. analyse  ──►  2. manual testing  ──►  3. automation (Playwright or Cypress)  ──►  4. CI + live reports
+```
 
 | Step | What I do | What you get |
 |---|---|---|
 | **1. Analyse** | Explore the application, its users and risks, and plan the scope | Test plan and coverage matrix (users × areas) |
 | **2. Manual testing** | Structured test cases with expected / actual results, exploratory testing, bug hunting with every user role | Test case workbook, detailed bug reports with steps to reproduce and evidence, a one-page test summary |
-| **3. Automation** | Playwright or Cypress with TypeScript – every manual test case automated 1:1, every bug as a test | A maintainable framework: page logic, test data and tests kept apart |
-| **4. CI & reports** | GitHub Actions on every push, visual regression, reports published online | A green / red status for every change and a live HTML report |
+| **3. Automation** | Playwright or Cypress with TypeScript – the framework you choose. Every manual test case is automated 1:1, and every bug is a test | A maintainable framework: page logic, test data and tests kept apart |
+| **4. CI & reports** | GitHub Actions on every push, visual regression, reports published online | A green / red status for every change and a live HTML report anyone can open in a browser |
+
+The project below shows this whole process on a real web shop – the manual testing repository and the
+two automation frameworks built from it.
 
 ---
 
@@ -29,6 +33,8 @@ then the same test cases automated twice.
 | 📝 **Manual testing** | [saucedemo-manual-testing](https://github.com/patrik-qa-dev/saucedemo-manual-testing) – test cases, 64 bug reports, test summary, evidence | [Test case workbook](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
 | 🎭 **Playwright + TypeScript** | [playwright-e2e-framework](https://github.com/patrik-qa-dev/saucedemo-automation-testing/tree/main/playwright-e2e-framework) – 158 tests, visual regression | [HTML report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/) |
 | 🌲 **Cypress + TypeScript** | [cypress-e2e-framework](https://github.com/patrik-qa-dev/saucedemo-automation-testing/tree/main/cypress-e2e-framework) – the same 158 tests | [Mochawesome report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/) |
+
+Both frameworks live in one repository with a shared CI: [saucedemo-automation-testing](https://github.com/patrik-qa-dev/saucedemo-automation-testing).
 
 Highlights:
 
