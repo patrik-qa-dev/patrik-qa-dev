@@ -54,7 +54,7 @@ Highlights:
 
 | Area | Tools | Report |
 |---|---|---|
-| **API testing** | k6 – requests, status codes, response content and response times checked | HTML report |
+| **API testing** | Postman collections run from the command line and CI with Newman · k6 – requests, status codes, response content and response times checked | Newman HTML report · k6 HTML report |
 | **Performance & load testing** | k6 – load, stress and spike tests with thresholds (response time, error rate) | HTML report with response times, throughput and errors |
 | **Unit testing** | JUnit (Java) | HTML test report, results in CI |
 | **Microbenchmarks** | JMH – Java Microbenchmark Harness | benchmark report (throughput / average time per operation) |
@@ -66,6 +66,8 @@ Highlights:
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+![Newman](https://img.shields.io/badge/Newman-CLI-FF6C37)
 ![k6](https://img.shields.io/badge/k6-7D64FF?logo=k6&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)
