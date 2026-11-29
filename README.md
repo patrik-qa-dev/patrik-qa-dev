@@ -1,6 +1,6 @@
 # Hi, I'm Patrik – QA Engineer 👋
 
-**ISTQB-certified QA engineer with 3+ years of hands-on experience in manual and automated testing of web applications.**
+**ISTQB-certified QA engineer with 3+ years of hands-on experience in manual and automated testing of web applications, API and performance testing.**
 
 ## How I test
 
@@ -50,15 +50,30 @@ Highlights:
 
 ---
 
+## Beyond the UI – API, performance and unit testing
+
+| Area | Tools | Report |
+|---|---|---|
+| **API testing** | k6 – requests, status codes, response content and response times checked | HTML report |
+| **Performance & load testing** | k6 – load, stress and spike tests with thresholds (response time, error rate) | HTML report with response times, throughput and errors |
+| **Unit testing** | JUnit (Java) | HTML test report, results in CI |
+| **Microbenchmarks** | JMH – Java Microbenchmark Harness | benchmark report (throughput / average time per operation) |
+
+---
+
 ## Tools
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?logo=k6&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)
+![JMH](https://img.shields.io/badge/JMH-benchmarks-5382A1)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![Excel](https://img.shields.io/badge/Test%20cases-Excel-217346?logo=microsoftexcel&logoColor=white)
 ![ISTQB](https://img.shields.io/badge/ISTQB-certified-0A3D62)
 
 ---
 
-*Need a structured test round or a test automation framework for your product? Feel free to reach out.*
+*Need a structured test round, a test automation framework, or API and performance tests for your product? Feel free to reach out.*
