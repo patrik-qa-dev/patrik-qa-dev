@@ -99,4 +99,4 @@ Highlights:
 
 ---
 
-*Need a structured test round, a test automation framework, or API and performance tests for your product? Feel free to reach out.*
+*Need structured testing, a test automation framework, or API and performance tests for your product – with detailed, customer-friendly reports? Feel free to reach out.*
